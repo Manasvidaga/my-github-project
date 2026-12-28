@@ -1,20 +1,7 @@
-tasks = []
-
-def show_menu():
-    print("\n--- TO-DO LIST MANAGER ---")
-    print("1. Add Task")
-    print("2. View Tasks")
-    print("3. Delete Task")
-    print("4. Complete Task")
-    print("5. Exit")
-
-while True:
-    show_menu()
-
-    choice = input("Enter your choice: ")
-
-    if choice == "5":
-        print("Exiting application...")
-        break
+def view_tasks():
+    if not tasks:
+        print("No tasks available.")
     else:
-        print("Feature not implemented yet.")
+        print("\nYour Tasks:")
+        for i, task in enumerate(tasks, start=1):
+            print(i, task)
