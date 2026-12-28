@@ -18,3 +18,19 @@ while True:
         break
     else:
         print("Feature not implemented yet.")
+
+def delete_task():
+    view_tasks()
+
+    try:
+        index = int(input("Enter task number to delete: "))
+
+        if index < 1 or index > len(tasks):
+            print("Invalid task number.")
+            return
+
+        tasks.pop(index - 1)
+        print("Task deleted successfully!")
+
+    except ValueError:
+        print("Please enter a valid number.")
