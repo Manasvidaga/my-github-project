@@ -1,5 +1,10 @@
 tasks = []
 
+def add_task():
+    task = input("Enter task: ")
+    tasks.append(task)
+    print("Task added successfully!")
+
 def show_menu():
     print("\n--- TO-DO LIST MANAGER ---")
     print("1. Add Task")
@@ -10,11 +15,11 @@ def show_menu():
 
 while True:
     show_menu()
-
     choice = input("Enter your choice: ")
 
-    if choice == "5":
-        print("Exiting application...")
+    if choice == "1":
+        add_task()
+    elif choice == "5":
         break
     else:
         print("Feature not implemented yet.")
